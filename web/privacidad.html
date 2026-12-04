@@ -45,8 +45,20 @@ pregunta si permites el seguimiento (App Tracking Transparency): si lo permites,
 identificador publicitario de tu dispositivo para anuncios personalizados; si no, los anuncios no son
 personalizados. Google puede tratar datos del dispositivo, dirección IP aproximada e interacciones con los
 anuncios según su <a href="https://policies.google.com/technologies/ads">política de publicidad</a>.
+Si estás en un estado de EE. UU. con ley de privacidad (por ejemplo, California), Google te muestra además
+un mensaje para que puedas rechazar la venta o el uso compartido de tus datos con fines publicitarios.
 Puedes cambiar tu decisión en <strong>Ajustes → Privacidad → Privacidad de los anuncios</strong> (y el
 seguimiento en los ajustes del sistema). Los suscriptores Premium no cargan el SDK de anuncios.</p>
+<p><strong>Mediación y pujas de anuncios.</strong> Para obtener mejores anuncios, AdMob subasta cada espacio
+publicitario entre varias empresas de publicidad ("mediación con pujas"). Las empresas que pueden participar son: Google AdMob (Red de AdMob), Unity Ads, AppLovin, Meta Audience Network, Mintegral, Pangle, Adagio, Bidease, Chocolate Platform, Equativ, Index Exchange, InMobi, Magnite, Media.net, Nexxen, OneTag, OpenX, PubMatic, Smaato, Verve Group y Yieldmo.
+Para pujar reciben, al cargarse un anuncio, datos técnicos del dispositivo (modelo, sistema operativo, idioma, tamaño de pantalla), tu
+dirección IP, tu ubicación aproximada (país o región, nunca tu posición exacta), el identificador publicitario solo si has permitido el
+seguimiento, y datos de cómo interactúas con el anuncio (visto, pulsado). No reciben tu nombre, email, teléfono ni tus avisos,
+favoritos o vehículos. Cada empresa trata esos datos como responsable o encargada según su propia política de privacidad, y algunas
+están fuera del Espacio Económico Europeo (por ejemplo en EE. UU. o Asia); en esos casos la transferencia se ampara en las cláusulas contractuales
+tipo o en el marco de privacidad de datos UE-EE. UU. que cada una declara. El formulario de consentimiento europeo y el de estados de EE. UU. muestran la
+lista completa y actualizada de estas empresas y te permiten rechazar o aceptar la personalización; si rechazas, solo se muestran anuncios no
+personalizados. Puedes consultar la lista en <strong>Ajustes → Privacidad → Privacidad de los anuncios</strong>.</p>
 
 <h3>Suscripción Premium</h3>
 <p>El pago lo gestiona Apple con tu cuenta: nunca vemos tus datos de pago. Para saber si tienes Premium
@@ -72,6 +84,7 @@ para identificarte.</p>
 <li><strong>Cloudflare</strong>: entrega el fichero de estado en tiempo real de nuestro servidor.</li>
 <li><strong>Apple Maps</strong> (iPhone) o <strong>Google Maps</strong> (Android): muestran el mapa.</li>
 <li><strong>Google AdMob</strong>: banners y anuncios bonificados en la versión gratuita (ver "Publicidad").</li>
+<li><strong>Socios de mediación y pujas de AdMob</strong>: Unity Ads, AppLovin, Meta Audience Network, Mintegral, Pangle, Adagio, Bidease, Chocolate Platform, Equativ, Index Exchange, InMobi, Magnite, Media.net, Nexxen, OneTag, OpenX, PubMatic, Smaato, Verve Group y Yieldmo (ver "Mediación y pujas de anuncios"). Cada una tiene su propia política de privacidad.</li>
 <li><strong>RevenueCat</strong>: comprueba si tienes la suscripción Premium.</li>
 </ul>
 
@@ -106,8 +119,10 @@ them is never shown.</li>
 <li><strong>Premium</strong>: payments are handled by Apple; RevenueCat receives an anonymous app ID
 and your purchase history to check your subscription. Premium users load no ads.</li>
 <li><strong>Ads</strong>: banners and rewarded ads, served by Google AdMob after asking for the consent required in Europe; on
-iPhone, the system also asks whether to allow tracking (personalised ads) or not. Change it in Settings →
-Privacy → Ad privacy.</li>
+iPhone, the system also asks whether to allow tracking (personalised ads) or not. If you are in a US state
+with a privacy law (for example, California), Google also shows a message so you can opt out of the sale or
+sharing of your data for advertising. Change it in Settings → Privacy → Ad privacy.</li>
+<li><strong>Ad mediation and bidding</strong>: AdMob auctions each ad slot among several ad companies. Those that may take part are: Google AdMob (Red de AdMob), Unity Ads, AppLovin, Meta Audience Network, Mintegral, Pangle, Adagio, Bidease, Chocolate Platform, Equativ, Index Exchange, InMobi, Magnite, Media.net, Nexxen, OneTag, OpenX, PubMatic, Smaato, Verve Group, and Yieldmo. To bid, they receive when an ad loads technical device data (model, operating system, language, screen size), your IP address, your approximate location (country or region, never your exact position), the advertising identifier only if you allowed tracking, and how you interact with the ad (viewed, tapped). They do not receive your name, email, phone number, reports, favourites or vehicles. Each company processes this data under its own privacy policy, and some are outside the European Economic Area (for example in the US or Asia); transfers rely on the standard contractual clauses or the EU-US Data Privacy Framework that each one declares. The European and US-state consent forms list all these companies and let you accept or refuse personalisation; if you refuse, only non-personalised ads are shown. See the list in Settings → Privacy → Ad privacy.</li>
 <li><strong>On-device data</strong>: favourites, vehicles, filters and preferences stay on your phone.</li>
 <li><strong>Delete your data</strong>: Settings → Privacy → Delete my data removes your anonymous account,
 all your reports and everything stored on the phone. For other requests use the
