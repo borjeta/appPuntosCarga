@@ -3,24 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Puntos de Carga</title>
+<title>Puntos de Carga: mapa de electrolineras en España, Portugal, Francia y Alemania</title>
+<meta name="description" content="App gratuita para iPhone con todos los puntos de recarga públicos de España, Portugal, Francia y Alemania en un mapa: estado en tiempo real, coste para tu coche y rutas con paradas de carga.">
+<meta name="apple-itunes-app" content="app-id=6832573777">
+<link rel="canonical" href="https://borjeta.github.io/appPuntosCarga/">
+<meta property="og:title" content="Puntos de Carga: mapa de electrolineras">
+<meta property="og:description" content="Todos los puntos de recarga públicos de España, Portugal, Francia y Alemania en un solo mapa.">
+<meta property="og:image" content="https://borjeta.github.io/appPuntosCarga/icono.png">
+<meta property="og:type" content="website">
 <link rel="stylesheet" href="estilo.css">
 <link rel="icon" href="icono.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "AllInOne Puntos de carga",
+  "alternateName": "Puntos de Carga",
+  "operatingSystem": "iOS",
+  "applicationCategory": "TravelApplication",
+  "description": "Todos los puntos de recarga públicos de España, Portugal, Francia y Alemania en un mapa, con estado en tiempo real cuando el operador lo publica, coste y tiempo de carga para tu coche y rutas con paradas de carga.",
+  "url": "https://borjeta.github.io/appPuntosCarga/",
+  "downloadUrl": "https://apps.apple.com/es/app/id6832573777",
+  "image": "https://borjeta.github.io/appPuntosCarga/icono.png",
+  "inLanguage": ["es", "en"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "author": { "@type": "Person", "name": "Borja Alventosa Julià" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "¿Qué cargadores aparecen en la app?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Aparecen los puntos de recarga públicos de España, Portugal, Francia y Alemania que figuran en los registros oficiales donde los operadores están obligados a publicarlos (Reglamento UE 2023/1804): más de 130.000 estaciones de cualquier compañía, con sus conectores y su potencia."}},
+    {"@type": "Question", "name": "¿Cómo encuentro solo los cargadores de una compañía, por ejemplo de una eléctrica o de una gasolinera?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Escribe el nombre de la compañía en el buscador del mapa, o una palabra como «luz» o «gasolinera», y elige una sugerencia. El mapa y la lista «Cerca» muestran solo los cargadores que opera esa compañía, en todos los países a la vez."}},
+    {"@type": "Question", "name": "¿Se ve si un cargador está libre?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Sí, cuando el operador publica el estado en tiempo real (libre, cargando o averiado). En la versión gratuita se desbloquea viendo un anuncio breve; con Premium está siempre a la vista. Además, otros conductores pueden avisar de si un cargador funciona."}},
+    {"@type": "Question", "name": "¿Cuánto me costará y cuánto tardaré en cargar mi coche?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Elige tu coche entre más de 1.200 modelos y la app calcula cuánto tardas en cargar del 20 % al 80 % (o el tramo que elijas) en cada cargador. Donde el operador publica su tarifa, también calcula cuánto te costará."}},
+    {"@type": "Question", "name": "¿Puedo planificar un viaje largo en coche eléctrico?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Sí. Indica el destino y la batería con la que sales, y la app propone dónde parar a cargar, cuánto cargar en cada parada y cuánto tiempo te llevará."}},
+    {"@type": "Question", "name": "¿Funciona sin cobertura?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Sí. Eliges qué países descargar y el mapa funciona sin conexión con los últimos datos guardados. El estado en tiempo real y los avisos de la comunidad necesitan conexión."}},
+    {"@type": "Question", "name": "¿Es gratis? ¿Hay que registrarse?",
+     "acceptedAnswer": {"@type": "Answer", "text": "La app es gratuita, con anuncios, y no pide registro. Hay una suscripción Premium opcional, mensual o anual, que quita los anuncios y deja el estado en tiempo real siempre a la vista. La app no paga ni inicia la carga: para eso se usa la app o la tarjeta del operador."}},
+    {"@type": "Question", "name": "¿Pertenece a alguna compañía eléctrica?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No. Es una app independiente que reúne datos públicos de puntos de recarga. No está afiliada a ninguna compañía ni la patrocina ninguna; los nombres de las compañías solo identifican quién opera cada cargador."}}
+  ]
+}
+</script>
 </head>
 <body>
 <main>
-<div class="hero"><img src="icono.png" alt=""><div><h1>Puntos de Carga</h1>
-<p class="muted">Todos los puntos de recarga públicos en un solo mapa.</p></div></div>
-<p>Encuentra cualquier punto de recarga público de España, Portugal, Francia y Alemania, sea de la compañía que sea, con su
-estado en tiempo real cuando el operador lo publica, el coste estimado para tu coche y un planificador de
-rutas con paradas de carga.</p>
-<p><a href="soporte.html">Ayuda y contacto</a> · <a href="privacidad.html">Política de privacidad</a> ·
-<a href="https://github.com/borjeta/appPuntosCarga">Código fuente</a></p>
+<div class="hero"><img src="icono.png" alt="Icono de Puntos de Carga"><div><h1>Puntos de Carga: todas las electrolineras en un solo mapa</h1>
+<p class="muted">España, Portugal, Francia y Alemania, sea de la compañía que sea. Gratis para iPhone.</p></div></div>
+
+<p><a class="boton" href="https://apps.apple.com/es/app/id6832573777">Descargar en la App Store</a></p>
+
+<h2>Qué hace por ti</h2>
+<ul>
+<li><strong>Un solo mapa para todas las compañías</strong>: más de 130.000 estaciones públicas con sus conectores (CCS2, Tipo 2, CHAdeMO…) y su potencia.</li>
+<li><strong>Busca por compañía</strong>: eléctricas, gasolineras o redes de recarga; o escribe «luz» o «gasolinera» y elige.</li>
+<li><strong>Estado en tiempo real</strong> (libre, cargando, averiado) donde el operador lo publica, y avisos de otros conductores.</li>
+<li><strong>Tu coche, tu coste</strong>: más de 1.200 modelos; tiempo de carga y, si el operador publica la tarifa, el precio.</li>
+<li><strong>Rutas con paradas de carga</strong>: dónde parar, cuánto cargar y cuánto tardarás.</li>
+<li><strong>Sin registro y sin conexión</strong>: tu ubicación no se guarda en nuestros servidores y el mapa funciona sin cobertura.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué cargadores aparecen en la app?</h3>
+<p>Aparecen los puntos de recarga públicos de España, Portugal, Francia y Alemania que figuran en los registros oficiales donde los operadores están obligados a publicarlos (Reglamento UE 2023/1804): más de 130.000 estaciones de cualquier compañía, con sus conectores y su potencia.</p>
+<h3>¿Cómo encuentro solo los cargadores de una compañía, por ejemplo de una eléctrica o de una gasolinera?</h3>
+<p>Escribe el nombre de la compañía en el buscador del mapa, o una palabra como «luz» o «gasolinera», y elige una sugerencia. El mapa y la lista «Cerca» muestran solo los cargadores que opera esa compañía, en todos los países a la vez.</p>
+<h3>¿Se ve si un cargador está libre?</h3>
+<p>Sí, cuando el operador publica el estado en tiempo real (libre, cargando o averiado). En la versión gratuita se desbloquea viendo un anuncio breve; con Premium está siempre a la vista. Además, otros conductores pueden avisar de si un cargador funciona.</p>
+<h3>¿Cuánto me costará y cuánto tardaré en cargar mi coche?</h3>
+<p>Elige tu coche entre más de 1.200 modelos y la app calcula cuánto tardas en cargar del 20 % al 80 % (o el tramo que elijas) en cada cargador. Donde el operador publica su tarifa, también calcula cuánto te costará.</p>
+<h3>¿Puedo planificar un viaje largo en coche eléctrico?</h3>
+<p>Sí. Indica el destino y la batería con la que sales, y la app propone dónde parar a cargar, cuánto cargar en cada parada y cuánto tiempo te llevará.</p>
+<h3>¿Funciona sin cobertura?</h3>
+<p>Sí. Eliges qué países descargar y el mapa funciona sin conexión con los últimos datos guardados. El estado en tiempo real y los avisos de la comunidad necesitan conexión.</p>
+<h3>¿Es gratis? ¿Hay que registrarse?</h3>
+<p>La app es gratuita, con anuncios, y no pide registro. Hay una suscripción Premium opcional, mensual o anual, que quita los anuncios y deja el estado en tiempo real siempre a la vista. La app no paga ni inicia la carga: para eso se usa la app o la tarjeta del operador.</p>
+<h3>¿Pertenece a alguna compañía eléctrica?</h3>
+<p>No. Es una app independiente que reúne datos públicos de puntos de recarga. No está afiliada a ninguna compañía ni la patrocina ninguna; los nombres de las compañías solo identifican quién opera cada cargador.</p>
+
 <h2>Datos abiertos</h2>
 <p>Esta web también publica los datos que usa la app (<a href="manifest.json">manifest.json</a>).
 Fuentes: Punto de Acceso Nacional, Dirección General de Tráfico (nap.dgt.es, CC BY); MOBI.E / NAP
 Portugal; Base nationale des IRVE, data.gouv.fr (Licence Ouverte 2.0); Bundesnetzagentur.de (CC BY 4.0);
 Open EV Data (github.com/KilowattApp/open-ev-data).</p>
+
+<p class="muted">Hecha por Borja Alventosa Julià · Actualizado el 12 de diciembre de 2026</p>
+<p><a href="soporte.html">Ayuda y contacto</a> · <a href="privacidad.html">Política de privacidad</a> ·
+<a href="https://github.com/borjeta/appPuntosCarga">Código fuente</a></p>
 </main>
 </body>
 </html>
